@@ -1,4 +1,5 @@
-HIPAA is one of the most crucial things for any healthcare entity that handles sensitive data about patient information. It is therefore important that these covered entities follow all the rules and regulations properly. They have to make sure that there are no breaches. The governing body has laid down specific rules and regulations with regards to HIPAA compliance and [HIPAA Compliance Certification](https://supremusgroup.com/training-courses/hipaa-compliance-training/). There are a number of benefits of this compliance and certification.
+HIPAA is one of the most crucial things for any healthcare entity that handles sensitive data about patient information. It is therefore important that these covered entities follow all the rules and regulations properly. They have to make sure that there are no breaches. The governing body has laid down specific rules and regulations with regards to HIPAA compliance and [HIPAA Certification](https://www.hipaatraining.net/). There are a number of benefits of this compliance and certification.
+
 Benefits of HIPAA compliance:
 
 **1. It helps in Defining Role Based Certification:**
@@ -16,7 +17,7 @@ It is important that the back up is taken on a regular basis. This could be dail
 Guidelines have been defined for protection of systems and all the software. It is important that all the devices are protected from malicious virus etc.
 
 **The importance of HIPAA Certification: **
-It is important that each and every staff member who is associated with healthcare organizations undergoes proper training. It is important that the employees have [HIPAA Certification](https://www.supremusgroup.com/). There are a number of benefits of this certification.
+It is important that each and every staff member who is associated with healthcare organizations undergoes proper training. It is important that the employees have HIPAA Certification. There are a number of benefits of this certification.
 
 When an individual has a certification one can be rest assured that they know all the finer nuances of HIPAA policies and rules and regulations.
 
